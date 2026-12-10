@@ -8,6 +8,8 @@ more hikes pencilled in). Dec 9 close $50,433 (+6.56%), pre-Fed high
 $51,100, post-Fed low $49,123, reclaimed $50,000, then slipped back under
 $49,000 intraday. Next test: November CPI, 8:30am ET today, core forecast
 +0.2% m/m; a hot core print reopens the January hike path (Polymarket 67%).
+CPI consensus: headline -0.1% m/m, core +0.2% m/m and 2.9% y/y; BofA says
+a 0.26% core reading supports back-to-back hikes.
 Thesis: hot CPI keeps the hawkish regime alive, the $49,123 post-Fed low
 breaks, BTC closes at $47,900 tomorrow.
 """
