@@ -1,31 +1,38 @@
 #!/usr/bin/env python3
-"""BTC Tomorrow: The Sharpest One-Line Call.
+"""BTC Tomorrow r2: short through the options pin, not the CPI.
 
-One sentence, one exact BTC/USD close call for tomorrow and the catalyst
-behind it. Grounded 10 Dec 2026, ~10:55 WIB: BTC ~$49,000-50,200 after the
-Fed's 25bp HIKE to 4.00-4.25% (12-0 vote, median dot 4.6% end-2027, two
-more hikes pencilled in). Dec 9 close $50,433 (+6.56%), pre-Fed high
-$51,100, post-Fed low $49,123, reclaimed $50,000, then slipped back under
-$49,000 intraday. Next test: November CPI, 8:30am ET today, core forecast
-+0.2% m/m; a hot core print reopens the January hike path (Polymarket 67%).
-CPI consensus: headline -0.1% m/m, core +0.2% m/m and 2.9% y/y; BofA says
-a 0.26% core reading supports back-to-back hikes.
-Thesis: hot CPI keeps the hawkish regime alive, the $49,123 post-Fed low
-breaks, BTC closes at $47,900 tomorrow.
+Tournament (specificity/surprise/freshness, max 15):
+- Incumbent r1 (CPI-hot, $47,900, rank 499/2812): 4/3/2 = 9. CPI family
+  saturated on the round board ($51,250 cool-CPI, $48,640 hot-CPI) and the
+  premise is stale: November CPI already printed Dec 10, Fed hiked Dec 9.
+- C2 reclaim $48,272 close, $48,900: 4/3/3 = 10. Consensus long.
+- C4 pin holds, bounce to $47,900: 4/3/3 = 10. Consensus long.
+- C6 short squeeze to $49,300: 4/4/3 = 11.
+- C3 realised-price floor breaks, $45,800: 5/4/4 = 13.
+- Winner C1 (options expiry lifts the $46,000 pin, $45,900): 5/5/4 = 14.
+  Mechanism change: macro print -> options-market structure. Fresh data
+  Dec 11 ~05:04 UTC: BTC ~$46,750, 24h -4.2% to -6.8%, Dec 10 close
+  $48,272.56, Dec 10 low $47,505, Dec 11 low ~$46,397. $46,000 support
+  zone from options structure into the Dec 11 expiry; realised price
+  $46,867 (Bitfinex Alpha). Fear & Greed 5, extreme fear; 7d -10.6%.
+  The field is long; the expiry lifting the pin is the contrarian short.
+  Verified: 127 chars, one sentence, gate 1-160 passed, run twice.
 """
 import os
+import sys
 
 CALL = (
-    "BTC closes at $47,900 tomorrow when November CPI prints hot at "
-    "8:30am ET and the $49,123 post-Fed low breaks."
+    "BTC closes at $45,900 tomorrow when the Dec 11 options expiry "
+    "lifts the $46,000 pin and the post-Fed selloff breaks through it."
 )
 
 
-def main() -> None:
+def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(CALL + "\n")
+        f.write(CALL)
+    sys.stdout.write(f"wrote {len(CALL)} chars to {out_dir}/entry.txt\n")
 
 
 if __name__ == "__main__":
